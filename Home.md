@@ -1,0 +1,2 @@
+# Data Mining Combiner
+Data Mining Combiner (DMC) allows scientists and engineers to work with data processing algorithms without programming-related stuff and huge background knowledge in computing. Simply use functions from desired frameworks, combine them (even if they are written in different languages) and mine data!
